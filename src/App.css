@@ -1,38 +1,77 @@
-.App {
-  text-align: center;
+:root {
+  --bg: #0b1a26;
+  --bg-alt: #0f2433;
+  --text: #e8f1f8;
+  --muted: #bcd0de;
+  --accent: #5cc8ff;
+  --card: #112839;
+  --border: #1b3b52;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+* {
+  box-sizing: border-box;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+html,
+body,
+#root {
+  height: 100%;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial;
+  color: var(--text);
+  background: linear-gradient(180deg, #06121b 0%, var(--bg) 60%, #06121b 100%);
 }
-
-.App-link {
-  color: #61dafb;
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+section {
+  margin: 64px 0;
+}
+h1,
+h2,
+h3 {
+  margin: 0 0 12px;
+}
+p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.button {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #062033;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid #92dcff;
+  box-shadow: 0 6px 20px rgba(92, 200, 255, 0.2);
+}
+.grid {
+  display: grid;
+  gap: 16px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.img-cover {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.kicker {
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+.subtle {
+  color: var(--muted);
 }

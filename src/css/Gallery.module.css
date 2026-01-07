@@ -1,0 +1,11 @@
+.grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+.card {
+  display: grid;
+  grid-template-rows: auto auto;
+}
+.caption {
+  padding: 10px 12px;
+  color: var(--muted);
+}

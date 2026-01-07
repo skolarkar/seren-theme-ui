@@ -1,0 +1,22 @@
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+.body {
+  padding: 14px;
+}
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.features li {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.03);
+}

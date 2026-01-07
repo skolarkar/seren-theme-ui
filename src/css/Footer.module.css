@@ -1,0 +1,25 @@
+.footer {
+  border-top: 1px solid var(--border);
+  margin-top: 48px;
+}
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.meta {
+  display: flex;
+  gap: 16px;
+  color: var(--muted);
+}
+.meta a {
+  color: var(--accent);
+  text-decoration: none;
+}
